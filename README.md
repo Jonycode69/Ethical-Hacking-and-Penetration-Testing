@@ -173,9 +173,6 @@ This project provided practical experience in:
 ---
 
 
-The `Screenshots-Evidence` directory contains visual evidence collected during the assessment. Screenshots are organised according to the corresponding assessment activities.
-
----
 
 ## Disclaimer
 
